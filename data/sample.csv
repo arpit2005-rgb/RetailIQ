@@ -1,0 +1,1501 @@
+order_id,order_date,region,category,sales,profit
+1,2025-01-13,East,Technology,770.92,-29.6
+2,2025-12-13,North,Office Supplies,886.4,54.04
+3,2025-04-22,South,Office Supplies,45.46,6.86
+4,2025-11-29,West,Technology,677.88,50.57
+5,2025-01-04,South,Office Supplies,341.05,20.91
+6,2025-04-21,East,Technology,340.67,-35.3
+7,2025-06-26,East,Technology,125.09,26.88
+8,2025-07-13,North,Office Supplies,648.11,-2.21
+9,2025-07-05,South,Office Supplies,758.08,-87.35
+10,2025-05-29,North,Technology,796.9,225.72
+11,2025-08-21,East,Technology,462.35,16.22
+12,2025-05-17,North,Office Supplies,259.31,43.43
+13,2025-05-06,South,Furniture,645.63,25.65
+14,2025-11-24,South,Office Supplies,1187.53,14.42
+15,2025-01-29,South,Technology,924.29,233.4
+16,2025-02-03,South,Office Supplies,487.39,140.46
+17,2025-12-02,West,Furniture,384.47,112.4
+18,2025-03-15,East,Technology,774.99,-20.68
+19,2025-05-15,West,Office Supplies,678.03,33.7
+20,2025-03-12,West,Technology,270.99,61.76
+21,2025-03-20,South,Office Supplies,1034.71,63.2
+22,2025-07-15,West,Office Supplies,85.6,-2.08
+23,2025-01-06,North,Office Supplies,668.34,195.42
+24,2025-11-25,East,Technology,903.54,-2.94
+25,2025-01-02,East,Office Supplies,198.21,45.78
+26,2025-02-24,East,Office Supplies,614.14,63.77
+27,2025-07-11,South,Office Supplies,246.7,80.61
+28,2025-01-01,East,Furniture,1107.7,-155.37
+29,2025-06-07,South,Technology,1115.63,-32.98
+30,2025-02-10,North,Office Supplies,685.15,63.72
+31,2025-09-30,South,Technology,92.36,16.61
+32,2025-03-26,East,Office Supplies,1136.75,325.36
+33,2025-04-19,South,Office Supplies,513.53,3.01
+34,2025-11-29,East,Furniture,1194.23,358.04
+35,2025-05-07,South,Technology,547.27,10.42
+36,2025-04-28,South,Technology,710.09,-81.31
+37,2025-04-28,North,Technology,761.01,212.94
+38,2025-05-02,East,Office Supplies,94.32,8.74
+39,2025-10-20,West,Technology,651.69,157.91
+40,2025-04-08,North,Technology,970.92,174.27
+41,2025-07-30,West,Office Supplies,431.61,-53.05
+42,2025-11-27,North,Technology,787.61,40.41
+43,2025-02-25,South,Technology,413.77,-22.71
+44,2025-08-05,South,Furniture,543.85,44.22
+45,2025-02-08,West,Office Supplies,1050.64,-106.16
+46,2025-10-04,North,Technology,786.05,246.18
+47,2025-03-27,West,Furniture,1019.95,92.49
+48,2025-01-31,South,Furniture,1038.93,-154.72
+49,2025-08-21,East,Furniture,474.6,94.11
+50,2025-10-12,West,Technology,879.3,-48.41
+51,2025-01-30,North,Office Supplies,269.06,1.83
+52,2025-09-02,South,Technology,69.67,23.02
+53,2025-04-06,North,Office Supplies,105.33,-12.22
+54,2025-07-26,North,Office Supplies,1035.56,-27.85
+55,2025-11-14,North,Furniture,717.48,128.2
+56,2025-06-11,East,Technology,682.62,126.19
+57,2025-05-16,West,Technology,383.88,71.34
+58,2025-06-11,North,Technology,367.0,29.05
+59,2025-02-21,North,Office Supplies,1198.16,-52.03
+60,2025-06-28,North,Technology,325.59,11.32
+61,2025-10-06,East,Office Supplies,197.72,67.61
+62,2025-09-28,North,Office Supplies,970.45,250.91
+63,2025-12-06,North,Technology,366.26,-6.51
+64,2025-10-11,South,Furniture,1068.76,-9.75
+65,2025-06-25,South,Office Supplies,260.65,43.56
+66,2025-09-08,East,Technology,324.14,-33.66
+67,2025-05-22,North,Technology,514.06,8.63
+68,2025-05-15,South,Office Supplies,165.68,11.75
+69,2025-10-15,North,Technology,849.74,-95.49
+70,2025-03-18,North,Furniture,1060.9,149.86
+71,2025-03-07,North,Furniture,186.23,6.02
+72,2025-01-21,East,Technology,1120.37,214.03
+73,2025-07-01,West,Office Supplies,803.65,180.61
+74,2025-05-02,South,Technology,1111.66,323.17
+75,2025-06-20,West,Office Supplies,39.5,11.14
+76,2025-05-17,South,Office Supplies,974.79,-93.53
+77,2025-08-29,South,Technology,1047.88,270.66
+78,2025-06-06,South,Technology,557.76,-77.06
+79,2025-06-18,East,Technology,239.82,79.97
+80,2025-11-25,West,Office Supplies,342.16,116.53
+81,2025-01-15,North,Furniture,648.1,-39.35
+82,2025-05-16,North,Technology,1155.42,171.33
+83,2025-06-10,West,Office Supplies,421.37,144.16
+84,2025-10-23,South,Furniture,147.62,-18.87
+85,2025-09-24,South,Furniture,528.91,34.72
+86,2025-06-19,East,Office Supplies,1139.16,312.14
+87,2025-06-03,East,Office Supplies,866.51,46.96
+88,2025-06-01,South,Technology,488.86,29.44
+89,2025-12-13,South,Office Supplies,1129.03,151.91
+90,2025-01-01,East,Furniture,493.23,-22.15
+91,2025-11-07,East,Furniture,945.05,67.0
+92,2025-09-19,West,Office Supplies,814.0,-53.04
+93,2025-09-21,East,Technology,110.91,28.75
+94,2025-12-11,East,Technology,903.85,228.93
+95,2025-01-24,South,Furniture,185.35,28.85
+96,2025-08-22,West,Office Supplies,924.5,127.43
+97,2025-07-16,West,Furniture,864.83,-24.22
+98,2025-01-03,North,Furniture,790.71,-32.09
+99,2025-12-23,West,Technology,966.89,124.44
+100,2025-03-04,West,Technology,1101.79,276.23
+101,2025-10-14,East,Furniture,804.42,125.75
+102,2025-09-16,West,Office Supplies,865.94,63.18
+103,2025-09-01,West,Furniture,199.4,45.04
+104,2025-05-22,West,Office Supplies,1009.44,-30.66
+105,2025-05-27,South,Furniture,533.45,9.56
+106,2025-02-11,South,Technology,1072.7,-36.87
+107,2025-12-28,South,Technology,835.8,48.0
+108,2025-08-27,West,Technology,403.75,-18.81
+109,2025-10-27,North,Office Supplies,509.97,20.5
+110,2025-06-30,East,Furniture,17.02,4.71
+111,2025-08-03,South,Furniture,1144.58,-46.11
+112,2025-01-15,West,Furniture,528.64,97.5
+113,2025-03-26,West,Technology,959.79,326.68
+114,2025-07-21,North,Technology,645.61,110.64
+115,2025-08-25,South,Technology,171.48,-3.42
+116,2025-08-21,East,Furniture,399.55,92.14
+117,2025-08-04,East,Technology,461.16,39.27
+118,2025-01-27,East,Technology,901.34,157.8
+119,2025-11-30,North,Technology,939.67,305.21
+120,2025-01-11,South,Technology,247.24,-21.48
+121,2025-10-16,South,Furniture,806.66,161.12
+122,2025-03-27,North,Technology,922.61,306.64
+123,2025-01-14,East,Office Supplies,138.64,26.16
+124,2025-07-23,South,Technology,1150.23,167.99
+125,2025-05-05,North,Office Supplies,998.38,235.86
+126,2025-11-04,North,Office Supplies,1021.85,246.59
+127,2025-08-08,East,Technology,423.17,43.58
+128,2025-08-04,West,Technology,416.07,27.78
+129,2025-08-24,South,Furniture,441.0,-27.31
+130,2025-11-30,East,Office Supplies,630.88,160.31
+131,2025-09-05,West,Furniture,650.43,170.98
+132,2025-06-15,South,Technology,715.04,-7.53
+133,2025-08-26,West,Furniture,546.45,-74.13
+134,2025-04-04,West,Technology,1022.63,28.03
+135,2025-05-24,East,Office Supplies,317.44,-46.0
+136,2025-02-13,South,Office Supplies,1138.19,60.57
+137,2025-05-04,West,Office Supplies,670.66,138.1
+138,2025-01-09,North,Furniture,543.33,-21.3
+139,2025-06-06,East,Furniture,833.23,105.6
+140,2025-10-09,East,Furniture,419.07,84.41
+141,2025-05-09,South,Technology,332.39,70.02
+142,2025-10-02,South,Technology,385.5,-16.12
+143,2025-10-29,East,Technology,586.2,156.11
+144,2025-07-04,South,Furniture,362.53,-51.81
+145,2025-05-21,North,Technology,645.62,81.79
+146,2025-03-06,West,Technology,839.93,240.52
+147,2025-08-29,West,Furniture,693.14,14.11
+148,2025-05-10,West,Technology,1158.94,302.55
+149,2025-02-07,North,Technology,486.84,-36.71
+150,2025-06-05,North,Technology,679.78,-61.71
+151,2025-11-07,South,Office Supplies,919.69,36.96
+152,2025-06-02,West,Furniture,1091.12,146.55
+153,2025-02-20,South,Office Supplies,81.67,-3.63
+154,2025-03-22,South,Technology,795.91,100.28
+155,2025-07-29,West,Office Supplies,196.27,28.83
+156,2025-04-29,East,Office Supplies,356.6,-3.08
+157,2025-02-06,South,Furniture,1032.93,251.95
+158,2025-12-05,South,Furniture,753.82,-69.81
+159,2025-03-18,East,Technology,277.52,-31.72
+160,2025-06-07,East,Furniture,207.45,-18.22
+161,2025-12-25,West,Furniture,829.53,83.15
+162,2025-02-11,North,Furniture,597.62,129.84
+163,2025-01-14,North,Technology,728.42,241.07
+164,2025-10-22,North,Office Supplies,1004.79,261.96
+165,2025-03-31,West,Office Supplies,695.73,122.28
+166,2025-04-03,West,Office Supplies,1100.13,282.87
+167,2025-08-29,East,Furniture,1163.18,19.37
+168,2025-03-24,East,Furniture,807.46,158.94
+169,2025-07-25,North,Furniture,352.98,-37.41
+170,2025-03-01,West,Office Supplies,310.35,81.46
+171,2025-10-05,West,Furniture,11.37,-1.4
+172,2025-11-15,West,Office Supplies,626.94,44.53
+173,2025-05-17,South,Furniture,71.42,4.93
+174,2025-03-04,North,Office Supplies,840.92,129.87
+175,2025-03-23,East,Office Supplies,294.76,-42.2
+176,2025-04-26,North,Furniture,495.51,160.31
+177,2025-03-20,West,Office Supplies,780.77,-3.18
+178,2025-08-01,West,Furniture,849.44,-23.9
+179,2025-07-16,South,Office Supplies,666.01,69.35
+180,2025-02-05,East,Furniture,1056.4,21.06
+181,2025-05-17,North,Furniture,947.38,201.82
+182,2025-10-24,West,Technology,1006.6,73.76
+183,2025-06-20,West,Furniture,586.37,185.54
+184,2025-12-24,South,Office Supplies,1044.83,43.35
+185,2025-07-30,North,Furniture,1028.66,228.73
+186,2025-07-15,West,Office Supplies,849.22,209.08
+187,2025-03-19,West,Technology,785.9,-68.28
+188,2025-06-19,North,Furniture,1158.77,-116.04
+189,2025-01-08,South,Furniture,1093.43,312.14
+190,2025-02-08,West,Furniture,1164.25,22.45
+191,2025-11-29,North,Furniture,834.32,230.41
+192,2025-07-14,East,Office Supplies,1032.62,216.19
+193,2025-10-05,North,Office Supplies,913.69,-105.8
+194,2025-05-28,South,Office Supplies,761.08,-79.77
+195,2025-11-21,North,Furniture,1174.22,-78.46
+196,2025-01-15,North,Furniture,366.36,90.88
+197,2025-07-11,West,Technology,359.11,-10.02
+198,2025-12-16,South,Technology,500.34,-31.25
+199,2025-07-15,South,Furniture,735.3,225.31
+200,2025-08-25,East,Furniture,180.31,-4.03
+201,2025-08-27,East,Office Supplies,21.18,2.61
+202,2025-06-26,East,Office Supplies,97.9,32.41
+203,2025-08-22,East,Technology,831.47,290.75
+204,2025-02-24,South,Furniture,1025.47,139.42
+205,2025-12-25,East,Technology,694.03,235.26
+206,2025-05-21,North,Office Supplies,793.29,224.13
+207,2025-01-26,West,Furniture,936.19,222.69
+208,2025-06-30,South,Office Supplies,283.84,-15.59
+209,2025-12-04,South,Office Supplies,308.25,-31.26
+210,2025-01-21,East,Furniture,756.68,-100.88
+211,2025-03-09,North,Furniture,444.18,5.93
+212,2025-04-13,South,Office Supplies,504.45,145.4
+213,2025-09-14,East,Technology,445.37,-9.58
+214,2025-09-04,East,Office Supplies,991.38,282.74
+215,2025-08-28,North,Technology,967.04,219.59
+216,2025-12-13,West,Office Supplies,278.48,9.16
+217,2025-01-08,East,Office Supplies,950.91,-83.88
+218,2025-12-11,East,Office Supplies,448.62,18.17
+219,2025-07-10,North,Office Supplies,769.87,-25.47
+220,2025-10-15,East,Office Supplies,39.78,-1.56
+221,2025-08-26,East,Office Supplies,85.23,4.62
+222,2025-01-20,East,Furniture,176.33,-16.21
+223,2025-10-03,South,Furniture,289.41,22.23
+224,2025-12-23,West,Office Supplies,807.88,178.65
+225,2025-08-01,North,Furniture,193.88,30.6
+226,2025-05-24,North,Office Supplies,1127.47,39.76
+227,2025-05-01,East,Technology,537.63,183.04
+228,2025-11-27,East,Technology,447.13,21.94
+229,2025-03-04,West,Technology,235.87,42.78
+230,2025-11-02,North,Technology,773.63,188.3
+231,2025-03-06,South,Technology,299.85,79.43
+232,2025-10-28,South,Technology,669.51,9.56
+233,2025-11-02,North,Furniture,185.59,51.82
+234,2025-03-08,East,Technology,182.18,-17.31
+235,2025-03-09,North,Furniture,1041.07,255.05
+236,2025-06-15,North,Technology,293.14,-5.08
+237,2025-08-04,North,Office Supplies,160.84,-19.01
+238,2025-07-05,North,Furniture,543.45,55.39
+239,2025-01-23,East,Furniture,1135.04,194.85
+240,2025-09-03,West,Furniture,47.07,9.09
+241,2025-08-16,North,Technology,593.42,6.56
+242,2025-03-06,East,Office Supplies,186.52,31.06
+243,2025-06-16,West,Office Supplies,662.54,76.38
+244,2025-11-06,West,Technology,549.92,135.58
+245,2025-12-02,South,Furniture,146.15,11.07
+246,2025-06-23,West,Furniture,281.91,16.35
+247,2025-08-07,East,Office Supplies,123.15,-2.78
+248,2025-12-18,West,Technology,1144.78,-119.5
+249,2025-08-10,North,Office Supplies,111.58,24.48
+250,2025-10-12,North,Office Supplies,976.01,320.44
+251,2025-12-10,North,Furniture,678.4,18.18
+252,2025-08-05,North,Furniture,801.76,120.43
+253,2025-10-23,South,Technology,428.46,76.42
+254,2025-02-25,East,Office Supplies,276.85,9.35
+255,2025-10-21,South,Furniture,917.5,250.09
+256,2025-11-15,North,Office Supplies,1169.71,367.92
+257,2025-05-17,North,Technology,997.06,-13.33
+258,2025-06-23,East,Technology,917.27,-54.39
+259,2025-12-03,West,Technology,180.47,-14.27
+260,2025-01-16,North,Office Supplies,763.47,87.98
+261,2025-08-21,East,Technology,457.67,16.03
+262,2025-10-18,North,Technology,868.7,-62.73
+263,2025-01-26,North,Furniture,907.78,64.96
+264,2025-11-07,West,Furniture,514.58,-6.9
+265,2025-02-28,East,Furniture,908.38,-85.89
+266,2025-10-31,West,Office Supplies,817.08,149.99
+267,2025-07-22,North,Technology,64.05,-3.06
+268,2025-03-12,East,Furniture,1134.94,15.96
+269,2025-08-09,South,Technology,19.2,0.77
+270,2025-09-14,East,Technology,847.37,41.13
+271,2025-08-12,North,Furniture,893.03,277.36
+272,2025-10-22,West,Office Supplies,1035.91,54.09
+273,2025-05-29,North,Furniture,771.77,-107.72
+274,2025-11-13,West,Office Supplies,396.47,122.86
+275,2025-02-24,South,Furniture,114.87,16.59
+276,2025-07-22,East,Office Supplies,633.52,12.52
+277,2025-03-28,North,Office Supplies,406.35,67.7
+278,2025-04-10,East,Furniture,641.42,137.06
+279,2025-03-17,South,Technology,984.55,-75.59
+280,2025-11-05,South,Office Supplies,244.75,-27.49
+281,2025-11-18,West,Furniture,1142.04,259.5
+282,2025-08-18,East,Office Supplies,914.25,7.38
+283,2025-08-29,West,Office Supplies,533.32,0.75
+284,2025-01-29,East,Office Supplies,336.86,-38.03
+285,2025-01-20,North,Furniture,559.47,148.73
+286,2025-02-16,West,Furniture,101.31,14.2
+287,2025-01-22,West,Office Supplies,1145.54,201.52
+288,2025-09-01,South,Technology,392.62,29.55
+289,2025-06-25,North,Office Supplies,975.05,168.75
+290,2025-12-29,West,Furniture,56.58,6.34
+291,2025-07-06,East,Furniture,735.67,32.15
+292,2025-12-14,North,Office Supplies,931.61,161.78
+293,2025-02-18,West,Furniture,88.44,-2.12
+294,2025-11-05,South,Furniture,1023.36,-111.8
+295,2025-06-29,East,Office Supplies,799.7,159.33
+296,2025-11-01,North,Furniture,476.43,61.68
+297,2025-06-18,South,Office Supplies,775.76,156.25
+298,2025-12-17,North,Office Supplies,1137.06,210.62
+299,2025-01-10,East,Furniture,615.1,-36.83
+300,2025-09-06,South,Technology,264.89,92.71
+301,2025-06-01,North,Office Supplies,194.38,45.76
+302,2025-09-27,North,Office Supplies,1003.79,18.45
+303,2025-03-09,West,Technology,921.91,-63.5
+304,2025-11-16,South,Office Supplies,999.3,68.79
+305,2025-12-13,South,Furniture,498.92,77.48
+306,2025-08-18,South,Office Supplies,905.35,-27.54
+307,2025-08-29,South,Furniture,1159.06,219.24
+308,2025-08-14,West,Furniture,688.8,164.67
+309,2025-08-03,South,Technology,608.46,152.5
+310,2025-05-09,North,Office Supplies,174.69,15.77
+311,2025-02-22,North,Furniture,451.74,-48.82
+312,2025-08-19,South,Furniture,200.77,-20.91
+313,2025-08-19,East,Technology,1093.5,62.82
+314,2025-07-11,South,Furniture,481.78,167.3
+315,2025-01-15,East,Technology,456.15,122.97
+316,2025-03-16,South,Technology,783.45,-5.14
+317,2025-12-23,South,Office Supplies,997.42,84.34
+318,2025-02-10,North,Furniture,742.26,-31.3
+319,2025-11-08,West,Technology,187.93,44.74
+320,2025-03-04,North,Technology,292.79,17.54
+321,2025-08-23,North,Technology,954.74,256.2
+322,2025-10-02,North,Office Supplies,604.8,65.13
+323,2025-03-15,East,Furniture,297.91,-44.45
+324,2025-10-20,West,Technology,429.85,78.31
+325,2025-07-04,North,Office Supplies,111.88,13.65
+326,2025-09-17,North,Furniture,945.83,271.14
+327,2025-07-18,East,Furniture,61.81,13.82
+328,2025-02-04,East,Technology,434.94,94.15
+329,2025-10-25,East,Technology,757.63,-96.85
+330,2025-11-26,South,Office Supplies,659.76,54.31
+331,2025-11-20,South,Technology,837.51,-99.2
+332,2025-08-23,North,Furniture,933.67,-45.94
+333,2025-01-22,East,Furniture,951.42,102.46
+334,2025-10-06,West,Furniture,1187.06,-156.32
+335,2025-05-27,East,Technology,779.81,220.61
+336,2025-03-05,East,Furniture,404.99,119.37
+337,2025-07-17,East,Technology,894.54,87.76
+338,2025-09-23,East,Technology,602.05,128.56
+339,2025-11-05,South,Office Supplies,103.92,-0.32
+340,2025-06-17,East,Furniture,132.09,9.64
+341,2025-03-27,West,Furniture,864.02,63.56
+342,2025-06-30,West,Furniture,874.91,148.5
+343,2025-01-30,North,Office Supplies,951.86,160.63
+344,2025-12-14,South,Technology,442.34,-34.77
+345,2025-08-13,North,Technology,733.01,-85.31
+346,2025-07-07,East,Furniture,936.43,304.09
+347,2025-03-20,West,Furniture,48.54,1.75
+348,2025-10-21,South,Office Supplies,918.07,30.73
+349,2025-05-23,South,Technology,384.12,-52.64
+350,2025-09-23,West,Office Supplies,231.4,-21.09
+351,2025-12-27,West,Technology,932.21,324.58
+352,2025-09-09,South,Technology,349.84,-28.73
+353,2025-03-30,West,Technology,98.12,25.05
+354,2025-06-13,East,Office Supplies,1161.4,-136.5
+355,2025-06-03,South,Office Supplies,655.18,134.17
+356,2025-03-31,East,Office Supplies,843.26,-31.94
+357,2025-03-13,South,Furniture,1182.31,-161.81
+358,2025-07-08,West,Office Supplies,669.29,-56.97
+359,2025-02-03,East,Furniture,1062.25,371.57
+360,2025-09-27,West,Furniture,865.45,226.46
+361,2025-06-12,North,Furniture,97.76,8.11
+362,2025-03-07,South,Technology,625.66,41.49
+363,2025-01-29,North,Office Supplies,1093.75,-80.38
+364,2025-06-15,South,Furniture,205.94,66.67
+365,2025-05-26,North,Furniture,627.49,-32.53
+366,2025-05-21,South,Office Supplies,1148.06,1.62
+367,2025-09-15,South,Office Supplies,644.84,206.87
+368,2025-12-04,East,Office Supplies,193.49,-25.04
+369,2025-02-11,North,Office Supplies,1037.9,244.44
+370,2025-04-18,West,Office Supplies,324.94,55.08
+371,2025-11-18,East,Office Supplies,602.67,197.87
+372,2025-12-17,West,Furniture,584.7,44.89
+373,2025-03-22,West,Furniture,829.45,76.41
+374,2025-11-07,South,Furniture,252.79,70.97
+375,2025-06-26,West,Technology,389.99,89.83
+376,2025-02-24,East,Technology,622.83,51.84
+377,2025-05-07,South,Technology,328.29,-40.94
+378,2025-11-12,West,Technology,1135.01,376.08
+379,2025-06-17,East,Technology,1083.75,250.95
+380,2025-09-21,West,Furniture,602.94,174.57
+381,2025-02-16,West,Office Supplies,601.87,47.32
+382,2025-10-26,East,Technology,296.47,-36.98
+383,2025-12-01,West,Furniture,598.92,70.88
+384,2025-08-09,South,Furniture,1018.14,217.63
+385,2025-07-07,North,Furniture,918.99,-114.34
+386,2025-07-05,East,Technology,678.56,29.3
+387,2025-10-09,East,Office Supplies,545.92,103.83
+388,2025-02-19,West,Furniture,151.39,37.46
+389,2025-07-07,South,Technology,413.51,62.54
+390,2025-01-21,North,Technology,487.65,-39.73
+391,2025-08-31,West,Technology,406.32,62.22
+392,2025-06-17,East,Technology,623.45,28.98
+393,2025-06-03,East,Office Supplies,743.64,196.43
+394,2025-12-29,East,Furniture,643.48,165.94
+395,2025-12-11,North,Furniture,448.35,63.6
+396,2025-12-19,North,Office Supplies,958.14,83.64
+397,2025-10-24,South,Office Supplies,1160.81,-144.31
+398,2025-09-26,West,Technology,581.73,151.73
+399,2025-10-21,North,Technology,298.21,-41.91
+400,2025-03-19,West,Office Supplies,383.29,-18.42
+401,2025-11-10,West,Office Supplies,607.17,129.75
+402,2025-09-23,South,Office Supplies,849.87,10.64
+403,2025-09-27,West,Furniture,798.05,262.03
+404,2025-09-30,East,Office Supplies,557.0,15.12
+405,2025-12-15,East,Office Supplies,928.67,85.52
+406,2025-05-23,East,Technology,1149.23,368.61
+407,2025-05-28,South,Office Supplies,1178.89,238.72
+408,2025-06-28,East,Furniture,387.28,-34.49
+409,2025-07-14,West,Furniture,815.18,266.81
+410,2025-05-29,North,Furniture,967.49,317.0
+411,2025-08-15,East,Office Supplies,104.05,9.32
+412,2025-10-03,East,Office Supplies,250.46,49.61
+413,2025-11-12,South,Technology,173.35,-21.6
+414,2025-04-26,South,Technology,1087.17,-108.61
+415,2025-08-30,North,Office Supplies,403.05,94.87
+416,2025-10-09,South,Furniture,16.17,2.85
+417,2025-09-01,West,Office Supplies,1057.97,-53.19
+418,2025-06-14,East,Office Supplies,1157.06,-139.33
+419,2025-11-30,South,Office Supplies,924.78,202.84
+420,2025-01-20,South,Furniture,1021.9,297.5
+421,2025-01-19,West,Furniture,219.19,-12.46
+422,2025-05-29,North,Technology,901.31,-0.72
+423,2025-06-21,East,Furniture,727.31,250.59
+424,2025-09-10,South,Office Supplies,656.53,55.16
+425,2025-02-27,East,Technology,239.45,51.62
+426,2025-04-06,North,Office Supplies,781.46,14.5
+427,2025-12-12,South,Technology,361.08,56.14
+428,2025-07-27,West,Office Supplies,770.08,10.75
+429,2025-02-18,South,Technology,486.99,43.21
+430,2025-01-04,East,Furniture,1123.63,-36.23
+431,2025-06-18,East,Office Supplies,906.97,191.77
+432,2025-12-01,East,Office Supplies,23.61,-0.75
+433,2025-08-27,East,Technology,804.67,42.41
+434,2025-12-27,East,Office Supplies,608.0,-55.51
+435,2025-06-01,East,Office Supplies,1100.2,-43.54
+436,2025-09-02,South,Furniture,1149.26,257.28
+437,2025-08-01,West,Office Supplies,730.83,183.44
+438,2025-05-07,North,Office Supplies,992.47,72.82
+439,2025-02-09,North,Technology,847.48,224.06
+440,2025-04-14,South,Technology,1084.44,15.25
+441,2025-03-01,South,Office Supplies,629.21,89.08
+442,2025-09-19,West,Technology,118.22,9.07
+443,2025-08-22,North,Office Supplies,620.76,50.4
+444,2025-01-12,West,Furniture,970.23,250.54
+445,2025-10-24,North,Technology,897.51,55.51
+446,2025-10-05,North,Technology,843.46,289.36
+447,2025-05-27,West,Technology,571.76,134.07
+448,2025-11-27,West,Furniture,921.33,319.17
+449,2025-07-13,West,Technology,465.15,89.01
+450,2025-10-04,South,Office Supplies,797.53,223.42
+451,2025-10-03,West,Office Supplies,151.17,-13.05
+452,2025-01-02,North,Furniture,1174.68,95.74
+453,2025-08-06,West,Technology,865.72,-22.72
+454,2025-05-22,South,Office Supplies,421.93,98.2
+455,2025-12-05,West,Office Supplies,48.34,11.26
+456,2025-01-09,South,Technology,1061.67,-123.53
+457,2025-08-17,North,Technology,716.79,157.89
+458,2025-04-30,South,Technology,488.7,-39.06
+459,2025-04-30,East,Office Supplies,1192.25,177.6
+460,2025-06-14,South,Furniture,810.31,233.47
+461,2025-09-24,South,Furniture,1182.98,0.3
+462,2025-10-30,South,Office Supplies,82.54,15.63
+463,2025-01-25,East,Office Supplies,671.46,124.67
+464,2025-06-13,West,Furniture,945.11,-71.25
+465,2025-10-03,West,Technology,457.99,125.8
+466,2025-12-29,South,Furniture,367.88,113.08
+467,2025-08-02,South,Furniture,679.24,-19.41
+468,2025-11-28,North,Furniture,251.97,68.93
+469,2025-04-08,North,Furniture,120.03,4.63
+470,2025-01-21,North,Technology,729.91,184.17
+471,2025-12-10,South,Furniture,709.22,-32.31
+472,2025-06-05,North,Technology,1089.37,347.05
+473,2025-03-02,West,Technology,1154.87,228.45
+474,2025-07-23,South,Office Supplies,847.48,9.16
+475,2025-08-27,East,Furniture,346.84,-6.67
+476,2025-09-12,West,Technology,620.25,155.94
+477,2025-06-13,South,Furniture,869.67,5.62
+478,2025-04-24,South,Technology,64.4,-1.26
+479,2025-10-24,West,Furniture,1122.36,-82.82
+480,2025-07-14,South,Furniture,402.54,50.45
+481,2025-06-22,East,Furniture,1132.72,377.48
+482,2025-09-09,West,Technology,773.62,167.4
+483,2025-03-13,West,Technology,429.09,132.35
+484,2025-11-25,North,Office Supplies,655.14,-87.19
+485,2025-12-09,North,Technology,1017.57,57.18
+486,2025-04-29,North,Office Supplies,1012.63,-75.43
+487,2025-08-22,East,Technology,270.28,42.95
+488,2025-11-12,West,Office Supplies,803.44,75.46
+489,2025-10-10,West,Technology,17.87,-2.53
+490,2025-10-02,East,Technology,869.41,87.9
+491,2025-08-09,South,Technology,840.45,259.72
+492,2025-05-04,South,Office Supplies,634.02,71.79
+493,2025-05-17,West,Technology,980.11,35.8
+494,2025-10-17,South,Office Supplies,493.17,-18.28
+495,2025-02-11,North,Technology,824.01,43.38
+496,2025-09-01,North,Office Supplies,458.83,-66.66
+497,2025-09-13,West,Office Supplies,213.95,51.82
+498,2025-02-18,North,Technology,683.37,-30.27
+499,2025-10-18,West,Furniture,1043.06,-132.18
+500,2025-05-24,North,Technology,98.47,30.96
+501,2025-04-17,South,Office Supplies,384.24,100.08
+502,2025-06-03,South,Office Supplies,1115.36,-33.2
+503,2025-07-19,East,Furniture,1003.23,228.54
+504,2025-12-19,North,Office Supplies,176.54,39.32
+505,2025-02-20,West,Technology,421.57,113.54
+506,2025-11-11,West,Furniture,415.31,-56.14
+507,2025-08-19,West,Technology,335.26,9.36
+508,2025-08-10,South,Office Supplies,1129.96,161.51
+509,2025-11-13,East,Technology,462.29,95.49
+510,2025-03-20,West,Office Supplies,107.63,26.04
+511,2025-07-19,East,Furniture,193.59,-18.72
+512,2025-06-07,West,Furniture,16.18,3.73
+513,2025-02-14,South,Furniture,131.66,9.8
+514,2025-07-28,North,Technology,670.14,-70.49
+515,2025-11-02,East,Furniture,669.52,-96.3
+516,2025-02-13,South,Office Supplies,502.43,55.54
+517,2025-03-28,South,Furniture,825.53,0.47
+518,2025-02-02,South,Furniture,596.82,-7.17
+519,2025-02-09,East,Furniture,366.71,118.12
+520,2025-09-11,South,Furniture,867.87,-83.76
+521,2025-07-22,East,Office Supplies,372.54,14.88
+522,2025-08-14,East,Furniture,1036.02,267.02
+523,2025-11-01,South,Furniture,1032.82,10.67
+524,2025-04-13,West,Furniture,1137.26,-69.58
+525,2025-06-13,East,Office Supplies,483.91,95.56
+526,2025-10-22,South,Furniture,594.3,22.6
+527,2025-07-21,East,Technology,981.63,310.23
+528,2025-10-07,South,Office Supplies,247.76,57.93
+529,2025-08-25,South,Furniture,42.03,10.46
+530,2025-02-05,West,Office Supplies,999.23,99.57
+531,2025-05-04,East,Office Supplies,763.67,-55.69
+532,2025-07-13,North,Furniture,513.52,177.34
+533,2025-07-25,West,Office Supplies,580.29,-76.38
+534,2025-12-26,North,Technology,1162.43,272.56
+535,2025-07-01,South,Office Supplies,792.55,123.91
+536,2025-11-27,West,Furniture,680.23,226.42
+537,2025-01-06,North,Furniture,522.24,-20.37
+538,2025-10-13,South,Furniture,898.76,33.31
+539,2025-12-14,South,Furniture,561.05,195.72
+540,2025-06-01,West,Technology,584.5,-53.75
+541,2025-03-14,East,Furniture,1129.4,24.32
+542,2025-09-24,West,Furniture,943.28,83.09
+543,2025-12-23,West,Furniture,531.42,-61.86
+544,2025-12-30,North,Technology,63.17,17.35
+545,2025-12-13,South,Office Supplies,781.08,-21.9
+546,2025-03-23,East,Office Supplies,217.6,13.75
+547,2025-07-27,South,Technology,559.84,95.31
+548,2025-01-15,South,Furniture,524.24,76.59
+549,2025-12-27,South,Technology,472.71,-5.12
+550,2025-02-02,North,Office Supplies,847.47,-47.9
+551,2025-08-23,North,Furniture,397.92,73.75
+552,2025-11-24,East,Office Supplies,592.49,26.26
+553,2025-02-28,East,Furniture,477.13,130.14
+554,2025-12-11,East,Office Supplies,744.66,108.04
+555,2025-06-10,North,Technology,809.81,2.18
+556,2025-12-22,South,Office Supplies,227.82,10.08
+557,2025-10-22,West,Furniture,719.75,-41.11
+558,2025-12-22,South,Office Supplies,766.25,-51.01
+559,2025-04-06,East,Furniture,353.71,56.49
+560,2025-01-05,West,Technology,1039.97,-54.53
+561,2025-10-15,West,Furniture,466.89,89.81
+562,2025-08-16,West,Technology,504.6,-54.83
+563,2025-04-23,East,Technology,46.72,-0.59
+564,2025-03-28,West,Office Supplies,649.75,143.76
+565,2025-10-09,North,Office Supplies,921.44,-85.6
+566,2025-07-07,North,Office Supplies,932.38,65.9
+567,2025-08-06,North,Office Supplies,270.06,71.58
+568,2025-06-02,North,Furniture,904.1,-16.81
+569,2025-02-14,West,Technology,1036.02,246.38
+570,2025-10-29,East,Office Supplies,291.97,45.29
+571,2025-11-12,South,Technology,519.52,133.39
+572,2025-10-19,East,Office Supplies,968.47,-9.16
+573,2025-06-15,East,Furniture,651.13,88.79
+574,2025-09-21,North,Technology,1143.35,378.89
+575,2025-01-31,East,Office Supplies,944.97,-81.79
+576,2025-05-08,South,Office Supplies,1040.63,11.5
+577,2025-12-13,West,Furniture,304.59,-24.04
+578,2025-11-18,West,Furniture,762.56,57.95
+579,2025-02-17,West,Office Supplies,764.02,171.83
+580,2025-07-08,West,Furniture,836.7,11.42
+581,2025-02-17,West,Office Supplies,12.94,2.36
+582,2025-02-02,West,Technology,436.29,145.75
+583,2025-09-11,East,Furniture,991.57,261.94
+584,2025-10-23,South,Office Supplies,411.93,113.78
+585,2025-12-16,North,Technology,948.08,-95.01
+586,2025-08-24,North,Technology,942.83,296.72
+587,2025-08-22,North,Furniture,198.0,-9.67
+588,2025-03-09,East,Technology,829.42,238.22
+589,2025-02-17,East,Furniture,1053.15,-114.57
+590,2025-11-29,South,Technology,800.77,38.57
+591,2025-12-25,South,Furniture,373.56,66.4
+592,2025-01-01,South,Furniture,847.4,-94.09
+593,2025-09-23,West,Technology,716.48,-104.58
+594,2025-03-03,West,Office Supplies,418.85,-35.15
+595,2025-07-16,North,Office Supplies,94.29,23.85
+596,2025-07-08,East,Technology,132.81,5.49
+597,2025-03-10,South,Technology,977.91,112.71
+598,2025-11-29,South,Furniture,20.08,0.51
+599,2025-03-19,West,Office Supplies,263.54,50.94
+600,2025-02-14,North,Technology,1033.36,233.77
+601,2025-07-16,East,Furniture,711.59,5.16
+602,2025-05-22,North,Technology,176.4,22.35
+603,2025-11-08,East,Office Supplies,724.01,-98.89
+604,2025-06-04,South,Office Supplies,1018.01,156.23
+605,2025-07-20,East,Office Supplies,234.49,-28.78
+606,2025-05-03,West,Furniture,1078.52,-100.98
+607,2025-11-01,North,Office Supplies,604.5,177.94
+608,2025-07-04,East,Technology,24.36,1.06
+609,2025-08-04,East,Office Supplies,1008.38,193.08
+610,2025-02-07,North,Office Supplies,917.64,-106.66
+611,2025-01-21,North,Furniture,322.0,33.26
+612,2025-09-14,West,Furniture,758.0,152.29
+613,2025-10-02,South,Furniture,108.09,-11.7
+614,2025-04-15,South,Office Supplies,104.04,1.39
+615,2025-11-29,North,Furniture,707.86,141.1
+616,2025-05-03,North,Technology,878.65,-93.92
+617,2025-08-21,North,Furniture,527.04,96.47
+618,2025-03-31,North,Technology,793.08,161.75
+619,2025-03-25,West,Furniture,844.78,94.2
+620,2025-05-13,South,Furniture,941.75,-81.49
+621,2025-05-18,North,Technology,939.54,16.45
+622,2025-09-26,North,Furniture,520.9,107.39
+623,2025-02-09,West,Furniture,696.22,73.38
+624,2025-10-18,South,Furniture,75.97,-5.42
+625,2025-10-21,North,Technology,930.26,205.02
+626,2025-01-07,South,Technology,13.06,1.12
+627,2025-03-18,South,Technology,465.75,58.89
+628,2025-12-02,West,Technology,1097.6,11.96
+629,2025-06-13,East,Technology,505.35,68.61
+630,2025-12-11,North,Technology,152.09,-5.84
+631,2025-01-24,West,Technology,623.77,179.95
+632,2025-06-09,East,Technology,1040.58,131.68
+633,2025-04-13,East,Office Supplies,19.48,4.72
+634,2025-05-05,West,Furniture,890.1,129.82
+635,2025-04-11,South,Technology,597.1,-87.66
+636,2025-04-30,East,Office Supplies,497.94,134.34
+637,2025-06-21,North,Office Supplies,1053.87,40.19
+638,2025-06-07,North,Technology,888.32,102.07
+639,2025-09-09,North,Technology,293.42,60.39
+640,2025-04-29,West,Office Supplies,120.7,35.94
+641,2025-02-13,North,Office Supplies,555.57,-46.25
+642,2025-02-08,North,Furniture,985.76,178.64
+643,2025-05-30,East,Furniture,165.54,51.82
+644,2025-06-17,East,Furniture,477.61,-6.7
+645,2025-04-14,South,Office Supplies,98.88,-9.44
+646,2025-08-19,West,Furniture,135.73,7.23
+647,2025-04-17,West,Furniture,647.75,52.9
+648,2025-02-16,South,Office Supplies,1024.45,2.16
+649,2025-11-05,North,Technology,848.6,227.39
+650,2025-02-16,South,Furniture,400.07,19.25
+651,2025-06-03,East,Technology,68.25,-9.18
+652,2025-08-20,South,Technology,491.23,39.8
+653,2025-03-13,North,Technology,966.64,-115.19
+654,2025-04-24,South,Technology,939.34,245.95
+655,2025-11-19,North,Office Supplies,452.97,64.8
+656,2025-02-08,North,Technology,1101.74,-56.33
+657,2025-03-07,North,Furniture,778.72,-69.1
+658,2025-01-26,South,Office Supplies,1131.31,75.32
+659,2025-09-12,North,Furniture,872.07,167.09
+660,2025-04-20,South,Furniture,215.64,-2.17
+661,2025-01-18,South,Office Supplies,1061.27,-2.6
+662,2025-10-09,West,Technology,500.27,-53.1
+663,2025-08-03,South,Office Supplies,465.79,136.16
+664,2025-11-19,North,Furniture,635.72,153.18
+665,2025-10-06,West,Furniture,437.34,133.97
+666,2025-07-18,East,Technology,607.85,-83.26
+667,2025-01-16,East,Technology,720.57,183.26
+668,2025-07-03,South,Technology,571.3,-57.09
+669,2025-05-17,North,Technology,791.67,109.13
+670,2025-07-18,East,Technology,1179.37,-73.06
+671,2025-12-24,East,Office Supplies,715.1,-97.18
+672,2025-10-18,South,Office Supplies,843.67,273.5
+673,2025-09-10,East,Technology,1005.67,95.76
+674,2025-04-30,South,Technology,117.41,13.29
+675,2025-11-11,South,Technology,10.81,0.22
+676,2025-06-15,North,Technology,221.18,-16.84
+677,2025-03-14,North,Office Supplies,848.59,237.89
+678,2025-07-11,West,Office Supplies,1153.06,-114.71
+679,2025-03-11,South,Office Supplies,369.1,119.72
+680,2025-09-07,East,Technology,952.29,193.88
+681,2025-11-11,East,Technology,678.75,124.05
+682,2025-07-13,East,Office Supplies,979.2,190.21
+683,2025-01-01,West,Office Supplies,161.54,-21.62
+684,2025-11-10,South,Office Supplies,726.84,96.51
+685,2025-03-14,East,Office Supplies,1124.66,-124.95
+686,2025-06-13,South,Office Supplies,422.7,123.71
+687,2025-12-29,East,Furniture,115.58,-16.68
+688,2025-12-21,North,Furniture,259.52,-5.62
+689,2025-01-01,North,Furniture,138.56,9.58
+690,2025-03-27,West,Furniture,509.39,148.17
+691,2025-07-12,North,Furniture,427.97,104.58
+692,2025-12-18,South,Technology,697.89,52.79
+693,2025-01-18,East,Technology,961.04,8.99
+694,2025-02-07,East,Technology,1142.48,335.85
+695,2025-02-08,North,Furniture,201.48,29.62
+696,2025-09-05,North,Furniture,740.24,237.78
+697,2025-08-11,South,Technology,206.35,-20.51
+698,2025-04-08,West,Office Supplies,254.61,32.35
+699,2025-10-04,East,Office Supplies,1111.43,-10.27
+700,2025-01-26,West,Office Supplies,292.68,36.54
+701,2025-01-28,East,Technology,594.23,37.91
+702,2025-12-05,West,Technology,360.51,-36.59
+703,2025-11-23,East,Technology,256.27,22.24
+704,2025-07-23,West,Furniture,147.46,43.86
+705,2025-11-25,West,Technology,325.36,11.55
+706,2025-04-06,West,Technology,463.92,-8.51
+707,2025-04-26,East,Office Supplies,563.42,-67.15
+708,2025-12-08,North,Technology,905.16,166.61
+709,2025-07-31,South,Office Supplies,971.73,-116.13
+710,2025-09-25,West,Office Supplies,470.66,91.09
+711,2025-10-21,South,Furniture,1124.27,-0.65
+712,2025-01-18,South,Technology,479.82,155.76
+713,2025-03-27,South,Technology,544.36,-47.31
+714,2025-12-16,West,Technology,513.82,179.14
+715,2025-11-01,East,Furniture,756.4,231.01
+716,2025-02-04,North,Furniture,1097.87,140.73
+717,2025-05-22,West,Technology,666.94,162.25
+718,2025-09-25,West,Technology,751.44,43.0
+719,2025-10-29,North,Technology,186.36,24.48
+720,2025-05-27,East,Furniture,130.18,-2.33
+721,2025-10-20,West,Technology,789.2,-50.43
+722,2025-11-13,West,Technology,489.54,23.45
+723,2025-12-20,South,Technology,1055.96,235.35
+724,2025-07-10,North,Furniture,1105.79,286.06
+725,2025-05-24,West,Office Supplies,370.64,71.32
+726,2025-04-27,South,Furniture,1167.27,393.5
+727,2025-06-14,East,Office Supplies,537.3,31.37
+728,2025-04-07,West,Technology,778.21,238.69
+729,2025-09-06,East,Technology,494.53,53.23
+730,2025-06-09,West,Technology,199.18,47.85
+731,2025-10-19,North,Technology,633.9,-33.99
+732,2025-01-30,South,Technology,1001.19,78.32
+733,2025-12-27,South,Furniture,1102.46,37.68
+734,2025-07-23,North,Office Supplies,562.42,-75.77
+735,2025-11-01,West,Technology,453.24,149.69
+736,2025-10-10,East,Furniture,574.75,-39.22
+737,2025-12-19,North,Furniture,1074.45,-146.42
+738,2025-10-20,South,Technology,69.08,12.0
+739,2025-05-18,West,Office Supplies,816.46,-114.28
+740,2025-12-16,North,Furniture,938.56,286.97
+741,2025-11-04,North,Technology,780.37,-18.58
+742,2025-06-06,East,Furniture,968.05,288.23
+743,2025-08-24,East,Technology,1023.39,85.3
+744,2025-11-16,West,Office Supplies,815.86,-80.64
+745,2025-12-06,East,Office Supplies,618.7,107.45
+746,2025-06-02,North,Furniture,734.77,-86.76
+747,2025-11-24,East,Furniture,1186.15,-23.04
+748,2025-11-30,East,Technology,856.2,-64.25
+749,2025-01-30,West,Office Supplies,920.91,9.02
+750,2025-01-14,West,Furniture,176.52,-3.58
+751,2025-07-18,North,Office Supplies,508.09,103.67
+752,2025-04-08,East,Office Supplies,690.73,142.76
+753,2025-11-23,West,Office Supplies,826.72,24.18
+754,2025-03-29,South,Furniture,367.23,-37.16
+755,2025-05-13,South,Office Supplies,162.25,48.64
+756,2025-04-24,East,Technology,788.78,175.19
+757,2025-06-19,East,Furniture,375.43,53.61
+758,2025-03-02,West,Technology,561.88,159.12
+759,2025-11-14,North,Furniture,704.45,207.61
+760,2025-12-15,West,Office Supplies,605.57,-0.5
+761,2025-03-19,South,Technology,74.33,1.59
+762,2025-08-23,South,Furniture,1184.76,333.15
+763,2025-02-11,West,Furniture,224.62,37.18
+764,2025-11-21,North,Technology,220.42,16.76
+765,2025-03-28,South,Furniture,259.17,62.88
+766,2025-03-08,West,Office Supplies,937.91,60.69
+767,2025-09-02,West,Technology,520.54,-68.26
+768,2025-07-11,North,Furniture,247.3,56.49
+769,2025-01-10,North,Office Supplies,641.93,139.17
+770,2025-06-26,East,Technology,279.26,-27.55
+771,2025-06-06,South,Technology,608.97,159.5
+772,2025-05-29,West,Office Supplies,364.86,40.19
+773,2025-08-11,South,Furniture,633.7,220.57
+774,2025-04-07,South,Furniture,593.31,-83.32
+775,2025-03-09,South,Office Supplies,276.94,-38.51
+776,2025-03-05,East,Office Supplies,610.51,107.0
+777,2025-11-24,East,Office Supplies,54.46,8.8
+778,2025-01-25,North,Office Supplies,716.77,192.14
+779,2025-03-01,West,Furniture,67.4,2.7
+780,2025-08-31,South,Technology,661.27,130.66
+781,2025-06-04,West,Office Supplies,760.07,-75.63
+782,2025-11-15,South,Furniture,629.17,166.94
+783,2025-11-13,North,Furniture,134.85,-12.54
+784,2025-04-12,South,Furniture,136.45,36.26
+785,2025-07-03,West,Furniture,1168.01,-81.54
+786,2025-04-17,West,Furniture,662.29,-21.69
+787,2025-02-15,North,Office Supplies,25.17,4.64
+788,2025-02-16,North,Office Supplies,187.48,39.71
+789,2025-11-26,South,Furniture,1086.69,374.18
+790,2025-08-26,North,Technology,362.27,92.95
+791,2025-05-29,East,Office Supplies,1050.23,6.67
+792,2025-02-18,North,Technology,888.86,245.32
+793,2025-03-29,East,Furniture,799.39,237.63
+794,2025-05-18,North,Furniture,1146.56,295.22
+795,2025-07-25,West,Furniture,227.61,-3.21
+796,2025-09-02,West,Office Supplies,469.0,137.45
+797,2025-03-09,North,Technology,208.47,-20.46
+798,2025-09-05,West,Technology,1094.36,170.35
+799,2025-11-10,North,Office Supplies,937.21,271.77
+800,2025-03-08,West,Furniture,875.46,-81.88
+801,2025-01-24,North,Furniture,499.43,88.64
+802,2025-12-14,South,Office Supplies,24.71,7.08
+803,2025-12-19,North,Furniture,627.73,113.53
+804,2025-06-27,West,Technology,305.81,82.42
+805,2025-11-10,North,Technology,674.43,115.8
+806,2025-08-29,West,Technology,196.74,-22.15
+807,2025-05-04,East,Furniture,595.06,-74.28
+808,2025-11-26,West,Furniture,275.02,71.11
+809,2025-08-16,West,Technology,103.81,28.89
+810,2025-03-02,West,Office Supplies,542.01,95.77
+811,2025-07-31,North,Office Supplies,132.15,16.46
+812,2025-11-06,East,Office Supplies,992.83,130.23
+813,2025-08-22,East,Furniture,788.97,207.23
+814,2025-08-21,East,Office Supplies,981.74,229.44
+815,2025-12-03,East,Office Supplies,723.94,55.21
+816,2025-12-04,South,Technology,125.95,2.6
+817,2025-05-30,East,Office Supplies,997.56,-96.6
+818,2025-09-10,South,Office Supplies,1077.28,238.35
+819,2025-05-11,South,Technology,496.96,-44.54
+820,2025-04-21,West,Technology,1024.11,213.42
+821,2025-08-01,North,Office Supplies,138.24,37.15
+822,2025-08-19,West,Office Supplies,710.69,102.81
+823,2025-09-13,North,Office Supplies,610.0,133.05
+824,2025-08-10,West,Office Supplies,668.34,160.76
+825,2025-12-21,South,Office Supplies,1093.12,281.61
+826,2025-12-03,East,Office Supplies,133.23,38.73
+827,2025-11-08,South,Furniture,508.21,24.87
+828,2025-05-31,West,Technology,418.0,-33.82
+829,2025-09-20,East,Office Supplies,727.0,90.08
+830,2025-10-11,South,Technology,383.55,-17.31
+831,2025-12-18,East,Office Supplies,860.12,-71.96
+832,2025-04-02,East,Office Supplies,855.37,-78.95
+833,2025-09-03,West,Office Supplies,429.16,96.1
+834,2025-05-27,West,Technology,1011.25,112.62
+835,2025-03-16,North,Office Supplies,40.07,-4.88
+836,2025-03-24,East,Office Supplies,327.7,-8.1
+837,2025-12-20,East,Technology,1008.86,228.81
+838,2025-08-20,North,Office Supplies,48.44,13.76
+839,2025-04-25,West,Technology,890.0,93.86
+840,2025-12-23,East,Office Supplies,958.23,174.63
+841,2025-07-18,West,Office Supplies,1112.52,7.04
+842,2025-01-07,East,Technology,667.03,106.91
+843,2025-08-15,South,Office Supplies,939.3,190.03
+844,2025-10-29,South,Office Supplies,780.68,259.3
+845,2025-04-01,North,Technology,360.07,119.27
+846,2025-03-03,West,Technology,884.74,56.85
+847,2025-03-08,South,Office Supplies,672.35,183.56
+848,2025-08-27,South,Technology,16.72,-1.22
+849,2025-01-27,East,Furniture,393.93,96.49
+850,2025-02-07,East,Office Supplies,664.69,-26.6
+851,2025-02-04,South,Furniture,228.8,27.81
+852,2025-06-28,South,Technology,490.07,89.03
+853,2025-05-31,South,Office Supplies,403.97,46.56
+854,2025-11-29,North,Technology,1195.99,220.62
+855,2025-11-25,South,Technology,540.34,103.35
+856,2025-02-28,West,Furniture,391.92,47.08
+857,2025-09-22,East,Office Supplies,346.57,87.13
+858,2025-01-23,East,Office Supplies,540.21,-29.03
+859,2025-02-19,South,Office Supplies,621.53,72.47
+860,2025-04-18,South,Office Supplies,756.05,46.95
+861,2025-10-03,West,Office Supplies,133.67,34.54
+862,2025-12-18,South,Technology,95.82,7.63
+863,2025-02-14,North,Technology,404.74,-24.69
+864,2025-02-06,South,Furniture,309.77,16.67
+865,2025-07-27,West,Furniture,546.84,-77.41
+866,2025-10-01,North,Office Supplies,811.23,170.47
+867,2025-10-27,North,Office Supplies,85.25,23.37
+868,2025-09-15,North,Furniture,435.66,106.06
+869,2025-02-14,East,Furniture,368.61,15.0
+870,2025-01-16,West,Technology,988.33,115.37
+871,2025-07-20,East,Office Supplies,172.29,-13.43
+872,2025-11-28,East,Technology,815.97,103.43
+873,2025-03-05,North,Technology,670.53,91.43
+874,2025-10-08,North,Furniture,478.96,-21.54
+875,2025-06-26,South,Furniture,892.3,270.2
+876,2025-03-14,South,Technology,1023.24,-40.53
+877,2025-04-10,North,Technology,1003.35,186.11
+878,2025-01-28,West,Office Supplies,685.08,85.52
+879,2025-02-04,East,Technology,355.88,-18.25
+880,2025-06-19,East,Technology,700.91,130.12
+881,2025-05-26,North,Technology,289.09,2.57
+882,2025-11-12,East,Office Supplies,546.27,77.62
+883,2025-07-06,East,Furniture,683.01,-44.86
+884,2025-04-24,West,Furniture,382.73,103.36
+885,2025-06-19,West,Furniture,169.82,12.34
+886,2025-09-07,North,Technology,931.97,161.02
+887,2025-05-24,South,Office Supplies,107.55,-5.57
+888,2025-11-17,North,Office Supplies,882.92,-99.15
+889,2025-09-17,North,Office Supplies,32.17,4.49
+890,2025-04-19,North,Office Supplies,925.35,-18.22
+891,2025-10-04,West,Office Supplies,1073.84,255.14
+892,2025-04-25,East,Technology,445.32,36.67
+893,2025-07-23,East,Office Supplies,617.39,-89.34
+894,2025-11-11,South,Office Supplies,294.27,-23.49
+895,2025-10-17,South,Office Supplies,199.47,43.09
+896,2025-01-21,South,Furniture,1127.62,-38.48
+897,2025-04-30,North,Office Supplies,324.58,-15.13
+898,2025-07-04,West,Furniture,1090.19,336.82
+899,2025-01-21,East,Technology,1059.05,213.79
+900,2025-05-21,East,Office Supplies,630.43,77.02
+901,2025-12-01,West,Furniture,216.88,31.2
+902,2025-02-09,East,Furniture,1078.89,362.87
+903,2025-07-27,East,Furniture,275.25,25.72
+904,2025-11-06,North,Office Supplies,583.71,169.87
+905,2025-04-28,North,Office Supplies,533.48,91.62
+906,2025-04-06,South,Furniture,261.71,39.52
+907,2025-12-05,South,Furniture,982.18,251.03
+908,2025-09-04,West,Furniture,867.1,-38.71
+909,2025-07-30,North,Technology,201.88,-25.93
+910,2025-03-24,South,Office Supplies,692.45,73.62
+911,2025-03-17,North,Technology,1070.05,-22.33
+912,2025-07-27,North,Office Supplies,224.24,47.98
+913,2025-02-13,South,Furniture,987.35,151.32
+914,2025-09-04,South,Technology,570.98,151.41
+915,2025-10-26,South,Office Supplies,725.0,130.37
+916,2025-12-18,East,Furniture,324.78,48.15
+917,2025-07-13,West,Technology,91.92,-8.8
+918,2025-09-16,West,Technology,250.79,38.31
+919,2025-11-11,North,Office Supplies,221.13,22.48
+920,2025-09-04,South,Office Supplies,149.84,17.93
+921,2025-12-14,West,Office Supplies,11.43,0.69
+922,2025-12-24,West,Technology,1051.04,335.5
+923,2025-07-15,East,Office Supplies,583.73,147.28
+924,2025-12-23,North,Furniture,1090.35,-90.56
+925,2025-04-30,North,Furniture,577.8,86.18
+926,2025-05-12,South,Technology,657.04,134.41
+927,2025-10-23,North,Office Supplies,949.41,-139.0
+928,2025-12-19,East,Furniture,788.91,24.56
+929,2025-11-30,East,Furniture,194.19,53.89
+930,2025-07-07,East,Office Supplies,514.04,25.05
+931,2025-10-10,West,Technology,252.4,8.86
+932,2025-05-10,East,Office Supplies,670.34,14.87
+933,2025-03-12,North,Office Supplies,849.54,-29.83
+934,2025-03-24,North,Technology,941.9,98.12
+935,2025-10-09,North,Technology,945.44,42.12
+936,2025-02-16,South,Furniture,766.69,239.92
+937,2025-02-02,East,Technology,528.1,18.7
+938,2025-07-16,West,Office Supplies,734.74,130.85
+939,2025-11-02,North,Technology,350.9,59.7
+940,2025-04-14,East,Technology,532.38,-70.91
+941,2025-09-22,South,Office Supplies,723.42,-47.21
+942,2025-05-03,North,Technology,52.91,-5.64
+943,2025-07-24,East,Office Supplies,338.36,16.1
+944,2025-09-23,North,Office Supplies,707.44,142.77
+945,2025-10-09,East,Office Supplies,1103.82,292.38
+946,2025-06-28,East,Furniture,1098.86,-40.5
+947,2025-08-21,West,Office Supplies,1156.04,-170.72
+948,2025-09-17,North,Office Supplies,218.29,-24.84
+949,2025-03-01,East,Office Supplies,360.16,92.41
+950,2025-12-22,West,Furniture,694.12,91.34
+951,2025-06-23,West,Office Supplies,926.26,74.43
+952,2025-01-15,West,Technology,708.32,-14.94
+953,2025-04-23,South,Furniture,465.38,26.16
+954,2025-10-02,North,Office Supplies,430.18,114.47
+955,2025-02-17,West,Office Supplies,305.43,68.54
+956,2025-10-11,South,Furniture,416.97,2.89
+957,2025-10-21,East,Technology,270.09,87.39
+958,2025-04-08,West,Office Supplies,822.9,-41.28
+959,2025-05-16,South,Technology,885.16,-43.03
+960,2025-11-13,East,Technology,307.14,73.55
+961,2025-02-10,West,Office Supplies,152.66,-22.39
+962,2025-01-22,West,Furniture,1029.94,165.13
+963,2025-10-22,East,Furniture,595.89,-34.9
+964,2025-09-19,East,Furniture,919.47,-35.82
+965,2025-01-28,West,Furniture,696.23,222.67
+966,2025-06-27,West,Office Supplies,48.75,11.6
+967,2025-03-03,West,Furniture,554.06,107.82
+968,2025-04-18,West,Office Supplies,24.07,-2.4
+969,2025-05-13,South,Office Supplies,440.31,-8.18
+970,2025-11-10,East,Furniture,330.6,-19.19
+971,2025-08-03,East,Furniture,514.49,142.6
+972,2025-04-03,South,Office Supplies,342.76,66.15
+973,2025-05-19,South,Office Supplies,978.89,64.71
+974,2025-03-16,South,Furniture,463.25,117.13
+975,2025-09-13,South,Office Supplies,220.16,23.89
+976,2025-09-07,East,Furniture,867.47,113.7
+977,2025-07-23,North,Office Supplies,685.72,-46.85
+978,2025-05-11,West,Office Supplies,266.41,-27.13
+979,2025-05-14,East,Furniture,896.07,116.65
+980,2025-05-12,East,Technology,1118.9,62.52
+981,2025-12-14,South,Office Supplies,427.8,59.01
+982,2025-03-31,East,Furniture,782.47,9.82
+983,2025-08-17,North,Furniture,617.43,96.83
+984,2025-03-16,South,Office Supplies,561.86,142.63
+985,2025-11-20,West,Technology,411.49,-45.45
+986,2025-06-10,East,Office Supplies,418.91,-1.81
+987,2025-11-27,West,Furniture,328.29,96.47
+988,2025-07-05,West,Furniture,939.36,-62.32
+989,2025-03-06,South,Office Supplies,1026.51,-24.82
+990,2025-02-10,South,Technology,895.21,43.44
+991,2025-08-31,North,Technology,123.71,29.13
+992,2025-02-12,North,Furniture,633.54,100.77
+993,2025-07-19,East,Technology,110.33,-2.9
+994,2025-11-17,South,Technology,348.17,39.47
+995,2025-01-18,East,Furniture,213.02,60.1
+996,2025-10-04,East,Office Supplies,565.96,40.99
+997,2025-12-24,South,Office Supplies,1163.76,173.16
+998,2025-11-22,West,Office Supplies,760.95,129.28
+999,2025-06-27,West,Office Supplies,645.2,-23.51
+1000,2025-06-07,East,Furniture,116.57,-2.34
+1001,2025-01-01,South,Furniture,371.25,-2.46
+1002,2025-12-19,West,Furniture,646.77,-0.13
+1003,2025-05-30,South,Technology,921.38,114.35
+1004,2025-10-15,West,Furniture,234.4,-5.87
+1005,2025-11-27,West,Furniture,860.78,-34.18
+1006,2025-11-17,South,Office Supplies,104.26,24.22
+1007,2025-12-22,East,Furniture,1092.85,190.41
+1008,2025-05-18,West,Technology,643.01,177.95
+1009,2025-05-29,North,Office Supplies,227.06,17.64
+1010,2025-12-25,West,Technology,548.79,5.66
+1011,2025-10-01,North,Technology,191.06,64.23
+1012,2025-03-06,West,Office Supplies,345.72,-50.44
+1013,2025-01-08,West,Technology,117.33,2.46
+1014,2025-09-13,East,Furniture,380.78,75.57
+1015,2025-02-11,South,Technology,47.77,-0.8
+1016,2025-10-06,West,Technology,476.98,-25.71
+1017,2025-07-15,North,Technology,1011.43,341.15
+1018,2025-07-17,West,Technology,860.47,188.28
+1019,2025-08-24,North,Office Supplies,49.88,9.13
+1020,2025-07-19,East,Furniture,258.05,-18.24
+1021,2025-10-09,North,Furniture,876.6,79.43
+1022,2025-07-04,North,Office Supplies,365.59,-15.03
+1023,2025-11-21,West,Furniture,144.38,-20.57
+1024,2025-10-27,North,Furniture,955.32,233.64
+1025,2025-01-22,West,Office Supplies,20.63,3.06
+1026,2025-02-15,South,Technology,451.96,45.18
+1027,2025-06-23,North,Technology,826.27,22.94
+1028,2025-10-02,North,Technology,193.16,18.14
+1029,2025-10-13,East,Furniture,386.92,83.8
+1030,2025-07-13,East,Office Supplies,35.41,-2.93
+1031,2025-09-06,West,Office Supplies,1079.41,-2.85
+1032,2025-04-08,South,Office Supplies,839.47,20.01
+1033,2025-05-21,South,Technology,881.56,101.88
+1034,2025-05-15,East,Furniture,544.77,-81.52
+1035,2025-07-14,South,Technology,769.25,122.98
+1036,2025-11-14,South,Furniture,443.25,93.3
+1037,2025-10-03,West,Technology,793.36,88.88
+1038,2025-10-10,South,Office Supplies,602.08,-5.08
+1039,2025-06-14,North,Technology,497.67,55.54
+1040,2025-03-08,South,Technology,89.35,-4.37
+1041,2025-02-20,North,Office Supplies,587.59,100.4
+1042,2025-09-08,East,Technology,472.43,15.67
+1043,2025-02-06,North,Technology,731.08,130.04
+1044,2025-02-10,West,Office Supplies,1114.8,-133.39
+1045,2025-08-01,East,Office Supplies,674.04,-81.46
+1046,2025-09-28,North,Office Supplies,744.15,-85.43
+1047,2025-04-21,North,Technology,371.65,79.01
+1048,2025-04-08,South,Office Supplies,642.68,114.68
+1049,2025-04-02,West,Office Supplies,688.33,-66.94
+1050,2025-07-03,West,Office Supplies,769.96,140.61
+1051,2025-03-27,South,Office Supplies,1060.56,53.85
+1052,2025-03-22,West,Furniture,411.64,124.0
+1053,2025-06-16,East,Furniture,664.6,154.25
+1054,2025-06-15,South,Office Supplies,522.4,64.16
+1055,2025-10-09,East,Furniture,456.33,150.97
+1056,2025-07-23,North,Office Supplies,542.52,-71.98
+1057,2025-01-09,South,Furniture,348.53,-51.13
+1058,2025-04-20,East,Technology,1181.43,278.54
+1059,2025-05-22,South,Technology,1132.58,-148.52
+1060,2025-03-12,East,Furniture,433.23,127.72
+1061,2025-05-12,East,Technology,307.33,41.56
+1062,2025-04-22,North,Office Supplies,687.19,8.48
+1063,2025-09-07,North,Office Supplies,584.21,99.97
+1064,2025-10-23,West,Technology,54.47,13.08
+1065,2025-06-21,East,Furniture,1107.03,64.5
+1066,2025-04-27,North,Office Supplies,1042.72,248.91
+1067,2025-06-06,North,Furniture,465.16,55.8
+1068,2025-09-15,South,Technology,188.0,-23.45
+1069,2025-07-21,West,Office Supplies,880.58,121.19
+1070,2025-08-10,East,Furniture,117.2,-8.91
+1071,2025-09-01,North,Office Supplies,410.04,20.34
+1072,2025-09-14,West,Office Supplies,111.24,-9.43
+1073,2025-10-14,South,Furniture,170.5,8.13
+1074,2025-10-15,South,Technology,689.88,-78.77
+1075,2025-06-15,North,Technology,934.36,173.67
+1076,2025-06-28,South,Furniture,514.01,11.44
+1077,2025-06-06,South,Furniture,789.94,124.9
+1078,2025-08-15,South,Furniture,1188.29,-151.58
+1079,2025-04-13,East,Technology,983.62,225.12
+1080,2025-02-27,North,Technology,1024.79,332.51
+1081,2025-05-28,North,Furniture,1112.81,219.11
+1082,2025-08-19,West,Technology,142.42,2.27
+1083,2025-04-19,South,Office Supplies,890.62,99.42
+1084,2025-09-05,South,Office Supplies,317.8,63.36
+1085,2025-10-26,North,Furniture,31.88,-2.07
+1086,2025-12-23,East,Technology,347.98,28.7
+1087,2025-02-04,West,Office Supplies,1134.76,-16.28
+1088,2025-12-04,East,Technology,1023.98,-143.83
+1089,2025-11-29,West,Technology,1042.22,354.25
+1090,2025-12-30,North,Furniture,615.16,56.8
+1091,2025-02-15,South,Technology,720.56,72.29
+1092,2025-12-31,North,Technology,555.0,-14.6
+1093,2025-06-20,West,Furniture,640.0,142.21
+1094,2025-12-17,East,Furniture,31.86,5.18
+1095,2025-09-14,East,Technology,291.08,47.42
+1096,2025-01-16,East,Technology,1055.63,-78.27
+1097,2025-12-03,South,Technology,1077.64,231.63
+1098,2025-12-14,South,Furniture,629.65,-18.78
+1099,2025-06-09,East,Furniture,191.77,23.23
+1100,2025-03-12,South,Technology,256.04,1.15
+1101,2025-09-26,South,Furniture,849.11,295.36
+1102,2025-03-16,South,Furniture,1171.17,-135.96
+1103,2025-03-02,South,Furniture,644.22,173.79
+1104,2025-01-16,East,Furniture,183.17,60.56
+1105,2025-11-23,East,Technology,370.98,88.87
+1106,2025-04-05,North,Office Supplies,137.06,21.72
+1107,2025-11-10,South,Office Supplies,730.67,-24.78
+1108,2025-07-03,North,Office Supplies,827.98,198.64
+1109,2025-11-06,West,Office Supplies,169.56,29.64
+1110,2025-07-18,West,Furniture,228.93,-18.6
+1111,2025-01-17,West,Technology,239.98,75.05
+1112,2025-04-24,South,Technology,1140.74,-133.39
+1113,2025-08-13,West,Office Supplies,1113.25,13.86
+1114,2025-05-07,West,Furniture,554.48,132.03
+1115,2025-07-14,East,Furniture,733.44,114.24
+1116,2025-11-01,North,Office Supplies,893.54,-85.19
+1117,2025-01-22,South,Office Supplies,553.71,65.86
+1118,2025-01-21,West,Office Supplies,1180.76,274.62
+1119,2025-04-08,East,Furniture,1155.48,56.64
+1120,2025-05-27,West,Technology,372.42,22.8
+1121,2025-01-28,South,Furniture,739.63,195.96
+1122,2025-09-14,North,Technology,547.52,131.06
+1123,2025-12-23,South,Furniture,1126.03,63.94
+1124,2025-04-02,West,Office Supplies,546.55,163.04
+1125,2025-08-21,North,Furniture,1076.0,12.95
+1126,2025-12-31,South,Office Supplies,781.81,169.36
+1127,2025-12-28,West,Office Supplies,118.52,3.73
+1128,2025-07-16,South,Furniture,633.34,79.28
+1129,2025-03-29,East,Office Supplies,62.25,17.78
+1130,2025-03-25,South,Technology,1036.58,243.16
+1131,2025-06-07,East,Office Supplies,71.06,16.65
+1132,2025-11-17,South,Technology,541.05,161.92
+1133,2025-01-02,East,Technology,1152.92,91.45
+1134,2025-10-06,North,Office Supplies,1027.94,299.49
+1135,2025-10-29,West,Furniture,293.08,16.14
+1136,2025-11-04,North,Technology,104.49,30.42
+1137,2025-11-18,South,Technology,340.95,-19.63
+1138,2025-06-28,North,Technology,75.53,20.92
+1139,2025-11-05,East,Furniture,803.73,249.31
+1140,2025-08-02,South,Technology,68.35,12.72
+1141,2025-12-21,South,Furniture,737.2,165.62
+1142,2025-01-19,North,Furniture,438.62,5.01
+1143,2025-02-04,West,Office Supplies,1078.06,-126.71
+1144,2025-03-04,East,Furniture,570.27,64.74
+1145,2025-12-23,South,Office Supplies,634.33,-76.7
+1146,2025-11-19,North,Furniture,689.93,146.29
+1147,2025-12-28,East,Furniture,729.69,112.68
+1148,2025-09-27,East,Technology,386.62,60.76
+1149,2025-11-20,West,Furniture,600.71,152.57
+1150,2025-04-30,East,Technology,1061.56,-158.39
+1151,2025-11-17,North,Office Supplies,38.54,10.56
+1152,2025-08-01,West,Technology,961.48,16.25
+1153,2025-11-23,South,Technology,676.89,115.28
+1154,2025-05-11,North,Furniture,831.12,0.12
+1155,2025-01-04,North,Office Supplies,664.49,11.06
+1156,2025-10-19,North,Technology,481.3,-25.51
+1157,2025-12-11,West,Furniture,1002.25,249.19
+1158,2025-09-04,South,Office Supplies,778.33,62.51
+1159,2025-06-21,West,Furniture,1039.62,326.33
+1160,2025-09-24,East,Office Supplies,76.67,16.29
+1161,2025-10-02,North,Technology,385.45,53.46
+1162,2025-07-01,North,Technology,404.75,-3.95
+1163,2025-07-12,South,Office Supplies,47.1,7.2
+1164,2025-03-01,East,Office Supplies,232.98,64.98
+1165,2025-05-20,West,Technology,854.71,84.21
+1166,2025-08-20,East,Technology,292.79,32.95
+1167,2025-07-11,North,Technology,218.27,66.94
+1168,2025-01-13,West,Office Supplies,538.09,-39.26
+1169,2025-09-05,East,Furniture,414.74,-32.5
+1170,2025-09-22,South,Technology,1047.44,222.36
+1171,2025-09-25,North,Technology,556.65,3.06
+1172,2025-11-01,North,Furniture,62.4,5.21
+1173,2025-09-24,East,Technology,64.91,9.01
+1174,2025-04-18,East,Technology,381.45,-20.49
+1175,2025-06-13,West,Office Supplies,339.21,-30.93
+1176,2025-05-21,North,Technology,187.69,61.78
+1177,2025-02-22,South,Office Supplies,675.95,17.01
+1178,2025-03-14,East,Office Supplies,389.0,-10.73
+1179,2025-11-10,East,Office Supplies,94.78,6.81
+1180,2025-08-30,North,Technology,164.79,6.89
+1181,2025-07-20,South,Office Supplies,112.48,16.65
+1182,2025-12-20,West,Office Supplies,715.38,19.9
+1183,2025-04-12,North,Furniture,405.48,54.29
+1184,2025-12-24,West,Technology,120.57,9.38
+1185,2025-12-30,West,Furniture,824.53,-28.16
+1186,2025-11-12,East,Furniture,276.32,12.72
+1187,2025-12-07,East,Furniture,842.54,64.57
+1188,2025-09-01,North,Furniture,46.01,4.11
+1189,2025-05-25,East,Office Supplies,1016.46,139.6
+1190,2025-07-27,North,Furniture,614.46,78.7
+1191,2025-06-04,West,Furniture,94.4,13.71
+1192,2025-05-05,South,Furniture,293.9,12.32
+1193,2025-12-22,West,Furniture,415.45,55.51
+1194,2025-12-22,South,Technology,417.22,75.64
+1195,2025-12-31,West,Technology,102.69,15.0
+1196,2025-10-12,North,Furniture,560.86,-34.72
+1197,2025-02-05,North,Office Supplies,1147.5,294.95
+1198,2025-07-14,East,Furniture,927.9,160.06
+1199,2025-04-22,South,Office Supplies,83.16,25.08
+1200,2025-01-01,South,Office Supplies,767.0,-57.83
+1201,2025-07-19,West,Technology,642.19,-30.29
+1202,2025-06-03,East,Furniture,1054.14,220.21
+1203,2025-02-15,North,Office Supplies,1098.99,377.19
+1204,2025-03-07,East,Technology,490.99,16.99
+1205,2025-01-28,North,Office Supplies,663.17,86.22
+1206,2025-02-26,East,Technology,1174.65,-38.03
+1207,2025-07-21,East,Office Supplies,845.64,35.01
+1208,2025-10-07,South,Office Supplies,464.06,-29.37
+1209,2025-10-12,West,Furniture,175.49,47.38
+1210,2025-12-10,South,Technology,193.58,-27.91
+1211,2025-03-15,West,Office Supplies,781.58,53.43
+1212,2025-02-13,South,Office Supplies,1188.36,300.62
+1213,2025-12-23,West,Office Supplies,1033.58,-62.12
+1214,2025-10-10,West,Furniture,616.2,17.04
+1215,2025-11-06,North,Office Supplies,231.09,22.9
+1216,2025-12-31,East,Furniture,879.79,275.62
+1217,2025-01-18,North,Office Supplies,695.86,63.76
+1218,2025-10-25,West,Office Supplies,448.61,-49.33
+1219,2025-09-27,East,Furniture,878.92,95.34
+1220,2025-11-09,North,Technology,632.79,54.56
+1221,2025-12-09,North,Office Supplies,892.61,148.93
+1222,2025-06-09,North,Furniture,959.74,112.79
+1223,2025-08-21,West,Office Supplies,22.83,4.95
+1224,2025-05-31,East,Technology,511.01,-67.63
+1225,2025-06-05,East,Technology,1108.21,182.47
+1226,2025-10-21,North,Office Supplies,697.99,240.93
+1227,2025-11-16,North,Furniture,972.59,89.85
+1228,2025-02-09,East,Furniture,160.92,-13.47
+1229,2025-05-12,North,Office Supplies,344.36,-32.45
+1230,2025-10-30,South,Office Supplies,217.79,15.97
+1231,2025-05-14,South,Furniture,971.33,-57.89
+1232,2025-01-17,East,Technology,637.59,212.75
+1233,2025-03-20,West,Furniture,718.7,169.03
+1234,2025-08-14,South,Technology,293.16,40.71
+1235,2025-01-28,East,Technology,1011.78,-125.2
+1236,2025-09-01,East,Furniture,562.18,125.41
+1237,2025-09-30,South,Furniture,905.39,173.61
+1238,2025-05-15,South,Office Supplies,474.18,135.21
+1239,2025-08-18,West,Office Supplies,24.12,0.19
+1240,2025-01-22,North,Office Supplies,641.0,108.14
+1241,2025-08-10,East,Furniture,1147.86,-17.03
+1242,2025-05-11,West,Furniture,964.76,228.24
+1243,2025-12-11,South,Office Supplies,901.42,16.86
+1244,2025-04-03,East,Office Supplies,831.43,-120.32
+1245,2025-02-04,North,Furniture,20.09,-2.03
+1246,2025-08-17,East,Technology,133.65,28.42
+1247,2025-01-18,North,Office Supplies,309.76,-32.22
+1248,2025-12-03,South,Office Supplies,1126.82,190.48
+1249,2025-03-03,North,Office Supplies,852.61,-72.51
+1250,2025-11-28,South,Technology,791.11,156.5
+1251,2025-08-28,North,Office Supplies,311.47,23.9
+1252,2025-08-07,East,Furniture,1194.34,-82.43
+1253,2025-02-01,West,Furniture,98.06,1.6
+1254,2025-05-16,South,Furniture,81.47,-9.39
+1255,2025-04-13,West,Technology,1175.51,203.06
+1256,2025-10-04,West,Technology,139.03,21.83
+1257,2025-08-15,East,Technology,136.44,-18.09
+1258,2025-05-09,West,Technology,93.79,27.97
+1259,2025-11-24,North,Technology,187.14,34.12
+1260,2025-12-25,East,Furniture,327.06,44.91
+1261,2025-09-09,West,Furniture,623.31,32.38
+1262,2025-02-05,South,Technology,876.04,36.98
+1263,2025-09-04,North,Office Supplies,830.22,97.68
+1264,2025-06-20,East,Furniture,1190.01,-145.66
+1265,2025-11-28,North,Furniture,1196.45,140.36
+1266,2025-02-11,West,Furniture,1153.5,200.59
+1267,2025-01-21,West,Office Supplies,220.18,-12.0
+1268,2025-02-24,East,Furniture,838.1,-90.15
+1269,2025-04-08,South,Technology,763.02,-40.79
+1270,2025-10-31,South,Furniture,866.49,38.46
+1271,2025-11-26,East,Furniture,953.36,111.51
+1272,2025-08-19,North,Technology,1002.76,19.7
+1273,2025-01-22,West,Technology,411.89,-18.19
+1274,2025-09-25,West,Office Supplies,788.08,224.68
+1275,2025-10-24,South,Technology,648.51,-85.32
+1276,2025-12-01,North,Furniture,178.49,54.19
+1277,2025-05-05,South,Technology,745.86,-47.64
+1278,2025-06-07,North,Furniture,69.45,10.81
+1279,2025-02-02,North,Technology,1004.07,98.97
+1280,2025-04-23,North,Technology,961.02,60.65
+1281,2025-12-14,West,Furniture,975.71,-87.42
+1282,2025-10-07,South,Furniture,824.07,221.03
+1283,2025-01-24,South,Furniture,953.79,-112.92
+1284,2025-08-01,South,Office Supplies,335.93,11.75
+1285,2025-05-05,North,Technology,206.36,-20.64
+1286,2025-11-10,West,Technology,1018.37,-144.8
+1287,2025-01-04,North,Technology,589.49,184.55
+1288,2025-10-31,East,Furniture,851.02,167.44
+1289,2025-09-01,South,Technology,952.77,-74.75
+1290,2025-08-19,West,Technology,332.43,106.06
+1291,2025-01-20,South,Office Supplies,736.54,73.61
+1292,2025-11-18,East,Furniture,1140.85,67.76
+1293,2025-04-09,North,Office Supplies,673.68,227.97
+1294,2025-10-04,South,Furniture,746.52,175.56
+1295,2025-05-22,North,Technology,794.6,-74.42
+1296,2025-08-31,West,Technology,187.57,-13.15
+1297,2025-01-28,East,Furniture,1107.98,-50.09
+1298,2025-11-12,West,Technology,309.14,-30.23
+1299,2025-10-03,South,Technology,72.42,17.58
+1300,2025-03-01,North,Technology,587.22,123.73
+1301,2025-06-16,West,Technology,715.32,159.91
+1302,2025-04-28,North,Furniture,1079.06,-38.96
+1303,2025-07-31,South,Furniture,292.17,86.39
+1304,2025-10-27,West,Technology,97.5,28.79
+1305,2025-11-09,West,Technology,182.48,7.97
+1306,2025-04-10,East,Furniture,172.32,-8.43
+1307,2025-12-21,North,Furniture,161.38,-13.19
+1308,2025-08-23,West,Technology,1023.47,235.57
+1309,2025-06-01,South,Office Supplies,271.63,88.65
+1310,2025-10-23,South,Technology,1087.64,60.74
+1311,2025-04-21,West,Furniture,630.9,-6.57
+1312,2025-05-07,South,Furniture,878.72,58.98
+1313,2025-10-30,South,Office Supplies,274.66,82.16
+1314,2025-01-23,North,Furniture,507.15,109.92
+1315,2025-08-06,West,Furniture,610.02,155.47
+1316,2025-02-20,West,Furniture,839.02,-24.96
+1317,2025-01-07,West,Technology,674.6,-56.43
+1318,2025-11-28,North,Technology,361.99,32.54
+1319,2025-12-27,West,Office Supplies,372.76,83.37
+1320,2025-08-21,West,Technology,39.05,11.21
+1321,2025-07-09,West,Office Supplies,492.38,82.08
+1322,2025-02-06,West,Office Supplies,1033.86,17.01
+1323,2025-08-07,East,Office Supplies,48.93,15.81
+1324,2025-04-17,North,Office Supplies,655.5,190.37
+1325,2025-01-29,East,Technology,885.56,-83.7
+1326,2025-11-13,North,Furniture,445.05,14.78
+1327,2025-12-27,North,Office Supplies,781.33,159.91
+1328,2025-06-21,South,Office Supplies,253.61,-23.64
+1329,2025-10-25,South,Office Supplies,579.41,133.52
+1330,2025-05-17,West,Furniture,391.35,-48.05
+1331,2025-08-20,West,Office Supplies,453.65,51.42
+1332,2025-12-30,East,Furniture,156.02,25.04
+1333,2025-12-21,North,Technology,961.89,284.67
+1334,2025-02-11,West,Technology,554.87,-3.23
+1335,2025-02-25,South,Furniture,1148.39,-107.93
+1336,2025-03-19,South,Office Supplies,186.07,60.67
+1337,2025-08-02,South,Furniture,37.0,0.86
+1338,2025-11-27,North,Furniture,538.19,-29.85
+1339,2025-04-29,East,Furniture,36.22,5.05
+1340,2025-06-17,West,Office Supplies,790.35,144.58
+1341,2025-10-08,West,Furniture,640.9,1.31
+1342,2025-06-06,South,Furniture,167.03,-6.11
+1343,2025-05-28,North,Technology,452.56,12.02
+1344,2025-03-27,South,Office Supplies,552.55,65.01
+1345,2025-03-31,South,Technology,226.91,-7.04
+1346,2025-06-12,South,Furniture,58.97,-1.17
+1347,2025-10-15,North,Office Supplies,229.55,1.94
+1348,2025-07-10,West,Office Supplies,419.18,141.57
+1349,2025-03-04,North,Furniture,645.04,203.53
+1350,2025-08-23,East,Technology,924.54,-136.7
+1351,2025-09-17,East,Office Supplies,888.81,180.18
+1352,2025-05-29,South,Office Supplies,573.95,122.98
+1353,2025-06-23,North,Office Supplies,1107.53,99.11
+1354,2025-12-14,North,Furniture,57.7,-7.94
+1355,2025-04-23,West,Furniture,744.85,-77.29
+1356,2025-11-25,South,Office Supplies,75.49,8.55
+1357,2025-05-23,South,Technology,939.73,-101.68
+1358,2025-12-13,North,Office Supplies,1020.85,48.2
+1359,2025-11-05,North,Office Supplies,593.65,18.13
+1360,2025-08-07,East,Furniture,186.06,6.78
+1361,2025-06-29,East,Furniture,348.73,100.14
+1362,2025-08-16,West,Furniture,114.24,-0.65
+1363,2025-08-06,West,Technology,968.75,259.39
+1364,2025-03-15,South,Furniture,721.54,63.0
+1365,2025-06-21,North,Office Supplies,1042.36,237.72
+1366,2025-07-29,East,Furniture,115.25,-7.21
+1367,2025-10-18,South,Technology,559.92,-31.91
+1368,2025-10-11,West,Technology,464.31,121.37
+1369,2025-10-27,East,Furniture,369.37,47.89
+1370,2025-01-14,North,Technology,561.51,-10.48
+1371,2025-11-22,West,Technology,1147.67,203.03
+1372,2025-08-02,South,Furniture,1072.3,325.33
+1373,2025-01-15,North,Furniture,777.3,75.03
+1374,2025-11-03,East,Office Supplies,1165.04,105.14
+1375,2025-05-13,West,Office Supplies,528.92,137.06
+1376,2025-10-22,North,Furniture,454.11,-31.14
+1377,2025-06-13,West,Office Supplies,79.63,-6.55
+1378,2025-05-20,East,Furniture,204.34,34.35
+1379,2025-01-25,East,Furniture,1146.64,131.64
+1380,2025-09-21,South,Office Supplies,1124.22,-65.63
+1381,2025-03-27,East,Furniture,122.47,32.26
+1382,2025-06-04,East,Office Supplies,825.11,164.18
+1383,2025-10-01,East,Technology,441.4,-63.36
+1384,2025-07-10,West,Furniture,626.62,12.63
+1385,2025-02-22,South,Technology,1093.84,111.23
+1386,2025-10-14,North,Furniture,999.57,80.21
+1387,2025-03-09,North,Furniture,100.92,2.43
+1388,2025-03-13,West,Office Supplies,832.35,92.86
+1389,2025-03-30,East,Technology,1164.43,258.77
+1390,2025-03-07,South,Office Supplies,151.13,-5.55
+1391,2025-03-08,North,Furniture,159.16,31.1
+1392,2025-02-09,North,Furniture,943.0,215.63
+1393,2025-02-25,North,Office Supplies,60.6,6.47
+1394,2025-03-02,East,Technology,80.53,-9.41
+1395,2025-02-19,North,Office Supplies,804.43,-38.05
+1396,2025-04-05,East,Technology,1082.4,-113.23
+1397,2025-05-23,East,Furniture,1016.58,-70.88
+1398,2025-11-10,South,Office Supplies,605.75,81.85
+1399,2025-10-24,North,Office Supplies,127.94,-5.31
+1400,2025-05-25,South,Office Supplies,237.94,-35.18
+1401,2025-04-20,West,Furniture,873.17,173.82
+1402,2025-12-11,North,Technology,230.3,61.58
+1403,2025-08-06,South,Office Supplies,1177.75,-42.66
+1404,2025-06-10,North,Furniture,144.29,-13.68
+1405,2025-07-04,East,Office Supplies,171.74,36.25
+1406,2025-09-10,North,Furniture,107.88,-0.88
+1407,2025-06-09,West,Technology,724.46,91.98
+1408,2025-08-08,South,Technology,355.8,105.81
+1409,2025-12-14,East,Technology,964.9,-138.57
+1410,2025-12-11,North,Furniture,812.25,56.07
+1411,2025-02-13,North,Technology,793.67,37.62
+1412,2025-02-22,South,Technology,837.09,26.67
+1413,2025-04-13,West,Technology,246.91,-8.29
+1414,2025-09-13,East,Office Supplies,515.4,120.08
+1415,2025-11-26,West,Furniture,716.44,62.98
+1416,2025-07-27,West,Office Supplies,727.77,-7.68
+1417,2025-02-25,North,Furniture,923.92,87.47
+1418,2025-03-10,North,Technology,284.68,62.32
+1419,2025-09-13,North,Technology,998.07,41.24
+1420,2025-03-20,East,Office Supplies,818.25,132.24
+1421,2025-12-05,West,Furniture,914.6,-44.85
+1422,2025-09-09,East,Office Supplies,797.89,17.4
+1423,2025-10-07,North,Technology,1033.01,356.76
+1424,2025-03-02,West,Furniture,1057.35,7.7
+1425,2025-08-24,North,Technology,457.84,-28.19
+1426,2025-06-05,South,Furniture,794.7,51.93
+1427,2025-07-19,West,Technology,381.83,51.33
+1428,2025-10-11,West,Furniture,593.76,77.86
+1429,2025-01-29,West,Furniture,196.01,19.08
+1430,2025-11-12,East,Furniture,1165.34,11.93
+1431,2025-01-24,South,Furniture,43.49,1.06
+1432,2025-01-14,East,Furniture,893.05,-90.49
+1433,2025-07-02,West,Furniture,420.72,-51.23
+1434,2025-05-01,East,Office Supplies,300.63,-32.33
+1435,2025-06-06,North,Furniture,828.71,-53.96
+1436,2025-01-20,West,Office Supplies,650.72,183.3
+1437,2025-08-04,East,Technology,685.98,135.81
+1438,2025-06-12,West,Office Supplies,709.71,32.04
+1439,2025-09-08,North,Office Supplies,691.32,129.66
+1440,2025-09-15,East,Technology,409.8,64.51
+1441,2025-08-12,South,Furniture,442.37,74.2
+1442,2025-02-08,South,Furniture,1169.19,-20.37
+1443,2025-10-21,West,Technology,363.81,59.04
+1444,2025-10-24,North,Office Supplies,1149.95,21.18
+1445,2025-09-29,West,Furniture,90.05,-4.06
+1446,2025-11-30,East,Office Supplies,956.83,241.18
+1447,2025-10-04,East,Technology,525.16,30.02
+1448,2025-09-21,West,Office Supplies,309.01,71.6
+1449,2025-01-10,South,Office Supplies,224.92,22.4
+1450,2025-08-28,East,Office Supplies,796.36,92.66
+1451,2025-08-11,North,Office Supplies,741.16,-36.82
+1452,2025-05-04,South,Office Supplies,560.36,107.96
+1453,2025-08-11,West,Furniture,367.33,102.89
+1454,2025-11-21,South,Furniture,1094.25,-18.09
+1455,2025-03-24,East,Office Supplies,351.58,52.95
+1456,2025-02-28,South,Technology,492.98,-67.12
+1457,2025-06-08,West,Furniture,958.48,124.52
+1458,2025-11-28,North,Technology,529.0,-37.2
+1459,2025-05-13,East,Office Supplies,172.35,21.6
+1460,2025-01-22,West,Technology,776.71,-95.02
+1461,2025-06-10,East,Technology,1076.84,323.36
+1462,2025-07-06,North,Furniture,494.34,158.97
+1463,2025-03-13,South,Technology,871.84,118.12
+1464,2025-03-03,East,Furniture,605.3,176.92
+1465,2025-03-04,East,Furniture,293.31,78.07
+1466,2025-05-01,West,Technology,887.31,-69.09
+1467,2025-05-21,West,Furniture,218.43,-4.99
+1468,2025-09-09,East,Office Supplies,711.48,230.77
+1469,2025-08-05,West,Office Supplies,386.62,-10.37
+1470,2025-03-16,East,Furniture,340.5,70.77
+1471,2025-01-11,North,Office Supplies,987.42,178.83
+1472,2025-12-20,South,Furniture,1129.61,142.74
+1473,2025-12-25,East,Office Supplies,378.03,-33.63
+1474,2025-08-15,West,Technology,1041.67,317.6
+1475,2025-05-11,East,Technology,477.64,151.97
+1476,2025-06-02,South,Technology,910.43,280.36
+1477,2025-11-26,West,Technology,761.31,-9.88
+1478,2025-09-09,West,Office Supplies,105.31,5.95
+1479,2025-08-05,North,Technology,1010.98,201.43
+1480,2025-06-30,West,Office Supplies,612.54,131.46
+1481,2025-06-17,West,Office Supplies,661.8,-90.22
+1482,2025-11-25,South,Office Supplies,72.0,5.16
+1483,2025-01-02,West,Technology,772.91,126.87
+1484,2025-02-12,North,Technology,383.33,-9.66
+1485,2025-11-29,South,Office Supplies,859.14,165.71
+1486,2025-06-13,West,Furniture,953.24,273.34
+1487,2025-03-30,East,Furniture,168.88,-8.56
+1488,2025-04-04,West,Furniture,503.25,162.24
+1489,2025-04-25,North,Technology,1062.37,330.99
+1490,2025-11-17,South,Technology,780.06,262.93
+1491,2025-12-26,South,Technology,245.94,12.42
+1492,2025-05-14,South,Technology,520.4,171.22
+1493,2025-10-18,North,Technology,212.45,44.46
+1494,2025-08-21,West,Technology,527.84,-19.93
+1495,2025-05-17,East,Office Supplies,251.74,24.44
+1496,2025-04-16,South,Furniture,164.94,35.19
+1497,2025-04-03,West,Technology,235.34,-31.92
+1498,2025-05-01,West,Technology,1171.59,40.79
+1499,2025-08-23,North,Technology,824.28,69.6
+1500,2025-12-21,West,Office Supplies,1047.02,-45.95

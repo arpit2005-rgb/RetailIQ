@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.db
+.env
+.streamlit/secrets.toml
+cleaned_sales.csv
